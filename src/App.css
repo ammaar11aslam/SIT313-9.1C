@@ -1,0 +1,82 @@
+
+.new-post-form {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 16px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+.new-post-form h2 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.new-post-form label {
+  font-size: 14px;
+  font-weight: bold;
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+.file-input-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.file-input-row input[type="file"] {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.file-input-row button {
+  background-color: #666;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.file-input-row button:hover {
+  background-color: #444;
+}
+
+.new-post-form input[type="text"],
+.new-post-form textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.new-post-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.new-post-form .post-btn {
+  display: block;
+  width: 100%;
+  background-color: #777;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 16px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.new-post-form .post-btn:hover {
+  background-color: #555;
+}
