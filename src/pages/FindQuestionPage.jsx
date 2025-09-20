@@ -12,7 +12,7 @@ export default function FindQuestionPage() {
     <div className="row" style={{ gap: 16 }}>
       <h2 style={{ margin: '0 0 8px 0' }}>Browse</h2>
 
-      {/* Search input */}
+      
       <input
         className="input"
         placeholder="Search by title or description…"
@@ -20,10 +20,10 @@ export default function FindQuestionPage() {
         onChange={(e) => setFilters({ ...filters, q: e.target.value })}
       />
 
-      {/* Any existing filters UI you already have */}
+      
       <Filters value={filters} onChange={setFilters} />
 
-      {/* Results */}
+      
       <div className="row" style={{ gap: 12 }}>
         {posts.map((p) =>
           p.type === 'question'

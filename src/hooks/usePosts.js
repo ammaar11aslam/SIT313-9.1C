@@ -15,13 +15,13 @@ export default function usePosts(filters = {}) {
     const unsub = onSnapshot(qRef, (snap) => {
       let data = snap.docs.map(d => ({ id: d.id, ...d.data() }));
 
-      // type filter (client-side)
+      
       if (type !== "all") data = data.filter(p => p.type === type);
 
-      // tag filter (client-side OR if you store normalized tags you can query by `array-contains`)
+      
       if (tag) data = data.filter(p => (p.tags || []).some(t => t.toLowerCase() === tag.toLowerCase()));
 
-      // text search (title/description)
+      
       if (q) {
         const needle = q.toLowerCase();
         data = data.filter(p =>

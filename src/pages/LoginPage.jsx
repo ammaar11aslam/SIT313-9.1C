@@ -7,7 +7,7 @@ export default function LoginPage() {
   const nav = useNavigate();
   const [email, setEmail] = useState("");
   const [pw, setPw] = useState("");
-  const [mode, setMode] = useState("login"); // 'login' | 'signup'
+  const [mode, setMode] = useState("login");
   const [err, setErr] = useState("");
 
   async function handleSubmit(e) {

@@ -1,4 +1,3 @@
-// src/services/posts.js
 import {
   addDoc, collection, serverTimestamp, onSnapshot,
   query, orderBy, deleteDoc, doc

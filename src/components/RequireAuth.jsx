@@ -3,7 +3,7 @@ import { useAuth } from "../contexts/AuthContext";
 
 export default function RequireAuth({ children }) {
   const { user, ready } = useAuth();
-  if (!ready) return null;         // or a spinner
+  if (!ready) return null;
   if (!user) return <Navigate to="/login" replace />;
   return children;
 }

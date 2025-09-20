@@ -121,7 +121,7 @@ button.block { width: 100%; }
   border-radius: 6px;
   padding: 16px;
   margin-bottom: 12px;
-  background-color: #fff; /* clean white card */
+  background-color: #fff;
   transition: box-shadow 0.3s ease;
 }
 
@@ -171,25 +171,24 @@ button.block { width: 100%; }
   background-color: #c9302c;
 }
 
-/* --- Sticky footer layout --- */
 html, body {
   height: 100%;
   margin: 0;
 }
 
 #root, .app-shell {
-  min-height: 100vh;              /* full viewport height */
+  min-height: 100vh;             
   display: flex;
   flex-direction: column;
 }
 
 .app-content {
-  flex: 1 0 auto;                 /* take remaining space, pushes footer down */
+  flex: 1 0 auto;                
 }
 
-/* --- Footer styling --- */
+
 .footer {
-  flex-shrink: 0;                  /* don't let it compress */
+  flex-shrink: 0;                  
   background-color: #333333;
   color: #fff;
   border-top: 1px solid #444;
